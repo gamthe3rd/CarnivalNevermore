@@ -1,0 +1,13 @@
+{
+  "name": "carnival-nevermore",
+  "version": "0.6.0",
+  "private": true,
+  "author": "Geert Alexander Moes of GAM Productions",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs && node tests/midway.cjs && node tests/pool.cjs && node tests/gallery.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}
